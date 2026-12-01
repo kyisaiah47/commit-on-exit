@@ -4,7 +4,7 @@
 
 Landing and reconciling back up files before they act, and neither uses `git reset --hard`, `git stash` or `git push --force`.
 
-<img src="../assets/rule-4.png" width="100%" alt="The white robot sets its green box on a separate white shelf beside a tall, untouched stack of grey boxes">
+<img src="../assets/rule-4.png" width="100%" alt="The image has three panels. In panel 1, the robot is about to shove over a tall stack of grey boxes to make room, and a red X marks the stack. In panel 2, the robot sets its green box on a separate empty shelf instead. In panel 3, the grey stack stands intact beside the shelf while the robot walks away.">
 
 An agent told to push can push. When the push is rejected, the fastest options are destructive: `git reset --hard`, `git stash` and `git push --force`. In a checkout shared with other agents, each option destroys or hides someone else's work. The pattern forbids these commands and provides tools that avoid them.
 

@@ -4,7 +4,7 @@
 
 *A path counts only if this session wrote it, it is not machine-written, and it changed during this session.*
 
-<img src="../assets/rule-2.png" width="100%" alt="At a long shared workbench, the white robot lifts only its own green box while grey boxes and paper stacks in front of the other workers stay in place">
+<img src="../assets/rule-2.png" width="100%" alt="The image has three panels at a shared workbench. In panel 1, the robot reaches for a grey box that belongs to someone else, and a red X marks it. In panel 2, the robot packs only its own papers into its green box while the other grey boxes stay put. In panel 3, the robot walks away with the closed green box, and every grey box remains where it was.">
 
 A shared checkout can contain dirty files from several agents, job-written state files, and half-finished changes. The hook therefore checks ownership per path. It does not tell a session to commit work that session did not write. Without ownership checks, a session could commit another agent's edit or bypass the hook.
 

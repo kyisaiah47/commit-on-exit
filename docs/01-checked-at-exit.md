@@ -4,7 +4,7 @@
 
 *The session that made a change checks it before it ends, not a job that runs later.*
 
-<img src="../assets/rule-1.png" width="100%" alt="The white robot pauses at an exit door, holds its green box up to a grey checkpoint post, and walks out">
+<img src="../assets/rule-1.png" width="100%" alt="The image has three panels. In panel 1, a white robot heads for the exit carrying loose grey papers that are its uncommitted work, and a red X stops it at the door. In panel 2, the robot packs the papers into its green box. In panel 3, the robot walks out through the open door carrying the closed green box with a check.">
 
 A cleanup job can find dirty repos, inspect each diff and commit edits that look finished. A nightly job usually leaves most edits alone because it cannot tell finished work from abandoned work. It cannot identify the task for each file or the files that a job writes intentionally. When it guesses, it commits someone's half-finished edit with a message nobody wrote.
 

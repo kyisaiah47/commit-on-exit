@@ -4,7 +4,7 @@
 
 *Work can stay uncommitted only with a recorded reason that the agent says to the human.*
 
-<img src="../assets/rule-3.png" width="100%" alt="The white robot stands beside an open grey box it leaves behind and hands a green note card to a grey clay hand reaching in from the edge">
+<img src="../assets/rule-3.png" width="100%" alt="The image has three panels. In panel 1, the robot walks toward the exit and silently leaves an open grey box behind, and a red X marks it. In panel 2, the robot hands a green note card to a human hand. In panel 3, the hand holds the note while the robot walks out, and the grey box stays on the floor.">
 
 An agent leaves work uncommitted because it forgot most of the time. A diff can also hold a secret, contain a deliberate experiment, or await a human's review. A guard with no escape gets switched off when it blocks valid work. The guard provides one escape, and that escape requires the agent to record a reason and tell the human.
 

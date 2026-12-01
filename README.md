@@ -28,6 +28,8 @@ The prompt instruction "always commit and push" does not hold. The model weighs 
 
 ## How it works
 
+<img src="assets/how-it-works.png" width="100%" alt="The image has three panels. In panel 1, two robots work at one shared desk, and each robot has its own grey papers. In panel 2, the first robot heads for the exit with loose papers while a red X stops it, and the second robot keeps working. In panel 3, the first robot walks out with its closed green box, and the second robot's papers remain untouched.">
+
 A Stop hook runs when the agent tries to end the session. It reads the session's transcript to find every path the session wrote. It checks each repository containing those paths. It blocks the stop while any of that work is uncommitted or unpushed. The block message lists the paths and the commands that finish them. A path another session wrote, a path a job writes, and anything dirty before the session started do not count.
 
 ```mermaid
