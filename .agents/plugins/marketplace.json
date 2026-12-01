@@ -1,0 +1,12 @@
+{
+  "name": "commit-on-exit-marketplace",
+  "interface": { "displayName": "Commit on Exit" },
+  "plugins": [
+    {
+      "name": "commit-on-exit",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

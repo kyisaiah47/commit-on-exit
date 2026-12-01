@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit on Exit"
+  short_description: "Agents commit and push their own work before they stop"
+  default_prompt: "Check whether this session left any of its own work uncommitted or unpushed."

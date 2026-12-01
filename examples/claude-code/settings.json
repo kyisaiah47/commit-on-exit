@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "python3 ~/.commit-on-exit/commit_on_exit.py start", "timeout": 10 } ] }
+    ],
+    "Stop": [
+      { "hooks": [
+        { "type": "command", "command": "python3 ~/.commit-on-exit/commit_on_exit.py check", "timeout": 120 },
+        { "type": "command", "command": "python3 ~/.commit-on-exit/commit_on_exit.py reconcile", "timeout": 600 }
+      ] }
+    ]
+  }
+}

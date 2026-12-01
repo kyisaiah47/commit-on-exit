@@ -1,0 +1,8 @@
+{
+  "name": "commit-on-exit",
+  "description": "Commit on exit for coding agents.",
+  "owner": { "name": "Isaiah Kim" },
+  "plugins": [
+    { "name": "commit-on-exit", "source": "./", "description": "Agents commit and push their own work before they stop, and leave everyone else's alone.", "version": "0.1.0" }
+  ]
+}

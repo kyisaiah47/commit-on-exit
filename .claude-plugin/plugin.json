@@ -1,0 +1,20 @@
+{
+  "name": "commit-on-exit",
+  "displayName": "Commit on Exit",
+  "version": "0.1.0",
+  "description": "A coding agent may not end its session with its own changes uncommitted or unpushed, and it never touches anyone else's dirty work.",
+  "author": {
+    "name": "Isaiah Kim",
+    "url": "https://github.com/kyisaiah47"
+  },
+  "license": "LicenseRef-Isaiah-Kim-Skills",
+  "keywords": [
+    "hooks",
+    "git",
+    "claude-code",
+    "codex",
+    "stop-hook"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "skills": "./skills/"
+}

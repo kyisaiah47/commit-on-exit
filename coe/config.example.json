@@ -1,0 +1,11 @@
+{
+  "roots": ["~/code"],
+  "exclude": ["~/code/vendor"],
+  "declaration_file": ".machine-written",
+  "shared_checkouts": [],
+  "remote": "origin",
+  "leave_ttl_minutes": 120,
+  "max_blocks": 3,
+  "slack_seconds": 120,
+  "attribute_generators": false
+}

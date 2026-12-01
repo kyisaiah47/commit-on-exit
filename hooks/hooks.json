@@ -1,0 +1,14 @@
+{
+  "description": "Commit on exit: record when the session starts, and block the stop while this session's own work is uncommitted or unpushed.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/coe/commit_on_exit.py\" start", "timeout": 10 } ] }
+    ],
+    "Stop": [
+      { "hooks": [
+        { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/coe/commit_on_exit.py\" check", "timeout": 120 },
+        { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/coe/commit_on_exit.py\" reconcile", "timeout": 600 }
+      ] }
+    ]
+  }
+}

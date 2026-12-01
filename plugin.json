@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "commit-on-exit",
+  "version": "0.1.0",
+  "description": "A coding agent may not end its session with its own changes uncommitted or unpushed, and it never touches anyone else's dirty work.",
+  "author": {
+    "name": "Isaiah Kim",
+    "url": "https://github.com/kyisaiah47"
+  },
+  "license": "LicenseRef-Isaiah-Kim-Skills",
+  "keywords": [
+    "skills",
+    "codex",
+    "claude-code",
+    "hooks",
+    "git"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Commit on Exit",
+        "shortDescription": "Agents commit their own work before they stop",
+        "longDescription": "A Stop hook that blocks a coding agent from ending its session while changes it made are uncommitted or unpushed. Ownership comes from the session's own write calls, a declaration file for machine-written paths and the session's time window, so other agents' work in the same checkout is never touched. Supports Codex and Claude Code. See the repository for setup, tested behavior and limitations.",
+        "developerName": "Isaiah Kim",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Check whether this session left any of its own work uncommitted or unpushed."
+        ],
+        "composerIcon": "./assets/mark-512.png",
+        "logo": "./assets/mark-512.png"
+      },
+      "publication": {
+        "release_notes": "First release: Stop hook, leave command, land and reconcile, tests."
+      }
+    }
+  }
+}

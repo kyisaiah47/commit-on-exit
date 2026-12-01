@@ -1,0 +1,7 @@
+# .machine-written: one regular expression per line, matched against repo-relative paths.
+# Paths that match are written by jobs, daemons or tools, not by agent sessions, so an
+# agent is never asked to commit them.
+^state/
+^logs/.*\.log$
+\.cache/
+^data/snapshots/
